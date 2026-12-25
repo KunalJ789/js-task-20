@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Up</title>
+</head>
+
+<body>
+
+    <input type="text" id="txt" onkeyup="convert()">
+    <br>
+    <br>
+    <input type="text" onkeydown="show(event)">
+    <p id="result"></p>
+    <script>
+        function convert() {
+            let str = document.getElementById("txt").value;
+            document.getElementById("txt").value = str.toUpperCase();
+            document.getElementById("txt").style.color = "red";
+        }
+
+        function show(e) {
+            document.getElementById("result").innerHTML = "You Pressed: " + e.key;
+        }
+    </script>
+</body>
+
+</html>
